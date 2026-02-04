@@ -1,0 +1,4 @@
+[2026-01-28 21:58:43] BLOCKED IP: 203.0.113.5 | Reason: Port Scan Attack | Threat: 🔴 CRITICAL
+[2026-01-28 21:58:43] UNBLOCKED IP: 203.0.113.5
+[2026-01-28 22:02:51] BLOCKED IP: 203.0.113.5 | Reason: Port Scan - High abuse confidence: 95% | Threat: 🔴 CRITICAL
+[2026-01-28 22:02:51] BLOCKED IP: 198.51.100.10 | Reason: Port Scan - High threat + Port Scan | Threat: 🟠 HIGH

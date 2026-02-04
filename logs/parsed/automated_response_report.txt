@@ -1,0 +1,47 @@
+======================================================================
+🤖 AUTOMATED RESPONSE REPORT
+======================================================================
+
+Total Alerts Processed: 5
+  - Blocked: 0
+  - No Action: 5
+  - Failed: 0
+
+======================================================================
+
+ACTION #1
+  IP: 192.168.1.50
+  Attack Type: Brute Force
+  Decision: NO_ACTION
+  Reason: Does not meet auto-block criteria
+  Status: ⏸️ No action taken
+
+ACTION #2
+  IP: 203.0.113.5
+  Attack Type: Port Scan
+  Decision: NO_ACTION
+  Reason: Does not meet auto-block criteria
+  Status: ⏸️ No action taken
+
+ACTION #3
+  IP: 198.51.100.10
+  Attack Type: Port Scan
+  Decision: NO_ACTION
+  Reason: Does not meet auto-block criteria
+  Status: ⏸️ No action taken
+
+ACTION #4
+  IP: 192.168.1.50
+  Attack Type: Unauthorized Access
+  Decision: NO_ACTION
+  Reason: Does not meet auto-block criteria
+  Status: ⏸️ No action taken
+
+ACTION #5
+  IP: 203.0.113.5
+  Attack Type: Unauthorized Access
+  Decision: NO_ACTION
+  Reason: Does not meet auto-block criteria
+  Status: ⏸️ No action taken
+
+======================================================================

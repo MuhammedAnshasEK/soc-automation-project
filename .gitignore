@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+venv\
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# API Keys (NEVER upload these!)
+configs/api_keys.py
+
+# IDE
+.vscode/
+*.swp
+
+# OS Files
+.DS_Store
+Thumbs.db

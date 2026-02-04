@@ -1,0 +1,22 @@
+======================================================================
+🔒 BRUTE_FORCE ALERTS - THREAT INTELLIGENCE ENRICHED
+======================================================================
+
+ALERT #1
+----------------------------------------------------------------------
+  Ip: 192.168.1.50
+  Failed Attempts: 6
+  Start Time: 2025-01-26 10:30:00
+  End Time: 2025-01-26 10:32:30
+  Targeted Users: ['admin']
+
+  🌐 THREAT INTELLIGENCE:
+     Threat Level: ⚪ CLEAN
+     Description: No abuse reports
+     Abuse Confidence: 0%
+     Total Reports: 2
+     Country: None
+     ISP: None
+
+======================================================================
+
