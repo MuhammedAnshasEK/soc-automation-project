@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🔒 Security Automation Tools with Python - SOC Project
 
 ## 📋 Project Overview
@@ -492,3 +493,7 @@ For questions or issues:
 ---
 
 **Last Updated:** January 2026
+=======
+# soc-automation-project
+Developing Security Automation Tools with Python for SOC Operations
+>>>>>>> dbf111387603afe4ce32b68ea48ddcec328d1228
